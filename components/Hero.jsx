@@ -1,24 +1,26 @@
-import { Heading, Button, ButtonGroup, Text } from '@chakra-ui/react';
+import SiteNav from './SiteNav';
 
-function Hero(props) {
-    return (
-        <div className="container hero-wrapper">
-            <div className="d-flex">
-                <div className="col-lg-7">
-                    <div className="hero-content">
-                        <p>Hi, my name is</p>
-                        <Heading mt={2} id="my-name" className="name"></Heading>
-                        <Text fontSize='xl' className="mb-5 hero-description">
-                            I'm a senior Software Engineer with 5+ years of experience specialized in full-stack JavaScript development.
-                        </Text>
-                        <div>
-                            <Button colorScheme='brand' as='a' href="mailto:almanzarortizjeffrey@gmail.com" me={2}>Reach out</Button>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    )
+export default function Hero() {
+  return (
+    <header className="hero">
+      <div className="container hero__inner">
+        <img
+          className="hero__photo"
+          src="/images/headshot.webp"
+          alt="Jeffrey Almanzar, smiling"
+          width="400"
+          height="400"
+          fetchPriority="high"
+        />
+        <h1 className="hero__intro">
+          <span className="hero__hello">Hi, I’m Jeffrey Almanzar.</span>{' '}
+          <span className="hero__bio">
+            I’m a senior software engineer focused on architecture, backend and AI, formerly at American Express. I
+            help teams build better software, not just more software. I live in Miami, FL.
+          </span>
+        </h1>
+        <SiteNav variant="home" />
+      </div>
+    </header>
+  );
 }
-
-export default Hero;

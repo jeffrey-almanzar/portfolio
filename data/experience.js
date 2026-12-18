@@ -1,175 +1,70 @@
-function Test(props) {
-    return (
-        <div className="experience d-flex">
-            <div className="logo-container">
-                <a target="_blank" href="https://www.rubensteintech.com/">
-                    <i className="fa-solid fa-building"></i>
-                </a>
-            </div>
-            <div className="experience-content">
-                <h3 className="company mb-3">
-                    <a target="_blank"
-                        href="https://www.rubensteintech.com/">RubyLaw</a>
-                </h3>
-                <div className="mb-3">
-                    <h4 className="position mb-2">Senior Software Engineer</h4>
-                    <p className="date-location mb-1">
-                        <span className="location">Remote</span>Jun 2020 - Present
-                    </p>
-                    <ul className="description-list">
-                        <li>
-                            Led the implementation of multiple high-impact projects, producing significant revenue for the company and earning a promotion to a senior position, collaborating with project managers to estimate and plan out tasks, assisting other engineers, and working closely with designers and QA engineers to improve quality.
-                        </li>
-                        <li>Implemented 30+ fully-responsive frontend templates following design mockups, ensuring WCAG compliance, SEO optimization, and great user experience, resulting in great client satisfaction, using technologies such as HTML, CSS, JavaScript, React.js, Sass, Bootstrap, Storybook, and other frontend technologies.</li>
-                        <li>Implemented foundational styles such as typography, iconography, and layout styles for multiple projects, ensuring code and design consistency across components and data display templates, utilizing HTML, CSS, React, Storybook and Icomoon.</li>
-                        <li>Improved web application load time by 10+ seconds by identifying the performance bottleneck and optimizing the request query, reducing the number of API calls from 22 to 2.</li>
-                        <li>Implemented system integrations, enhancing the functionality of the frontend website, fetching data from third-party APIs on a schedule and importing it into the RubyLaw CMS that powers the frontend, utilized JavaScript, Node, and RubyLaw REST API. </li>
-                        <li>Successfully performed multiple content migrations, meeting deadlines and ensuring smooth project launches, implementing export, data transformation, and data import scripts using JavaScript in a Node environment, and interacting with SQL databases.</li>
-                        <li>Contributed to 15+ live projects, strengthening client relationships by handling requests efficiently as they come-in, doing bug fixes and implementing full-stack billable enhancements using React, Node, Express, PostgreSQL, Kibana, Argo CD, Rundeck, and other technologies.</li>
-                    </ul>
-                </div>
-                <div className="mb-3">
-                    <h4 className="position mb-2">Software Engineer</h4>
-                    <p className="date-location mb-1">
-                        <span className="location">New York, NY</span>Sep 2019 - May
-                        2020
-                    </p>
-                    <ul className="description-list">
-                        <li>
-                            Fixed 20+ web accessibility issues on a client’s website and made it WCAG2 compliant, following the WCAG2 guidelines and leveraging my frontend development skills to fix the flagged issues using HTML, CSS, JavaScript, and React.
-                        </li>
-                        <li>Fixed the styling of server-side generated PDFs for multiple projects after swapping the PDF generation service from wkhtmltopdf to puppeteer for better browser CSS support, utilizing HTML, CSS, and Chrome Dev Tools for debugging purposes.</li>
-                        <li>Implemented and automated 100+ test cases, improving test reliability, reducing testing time, and making the testing process more efficient overall, utilized Cypress.io and collaborated with the QA team.</li>
-                        <li>Improved test-execution time by 10 minutes, finding a way to cache the access token so that only one login API call is required per test suite. Collaborated with the QA team, taught myself Cypress.io, and used Chrome Dev Tools heavily for debugging purposes.</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    )
-}
-function Test2(props) {
-    return (
-        <div className="experience d-flex">
-            <div className="logo-container">
-                <a target="_blank"
-                    href="https://www.powerschool.com/solutions/unified-classroom/schoology-learning/">
-                    <i className="fa-solid fa-building"></i>
-                </a>
-            </div>
-            <div className="experience-content">
-                <h3 className="company mb-3">
-                    <a target="_blank"
-                        href="https://www.powerschool.com/solutions/unified-classroom/schoology-learning/">Schoology</a>
-                </h3>
-                <div className="position-container">
-                    <h4 className="position mb-2">Software Engineer</h4>
-                    <p className="date-location mb-1">
-                        <span className="location">New York, NY</span>Jun 2019 - Aug
-                        2019
-                    </p>
-
-                    <ul className="description-list">
-                        <li>
-                            Developed a browser extension that allows Schoology’s employees to login as external clients to be able to provide a better client support service and improve client satisfaction. I learned how to use the Chrome Extension API, Schoology API, and leveraged my frontend development skills, utilizing HTML, CSS, and JavaScript.
-                        </li>
-                        <li>
-                            Implemented an autocomplete feature to improve the UI/UX of the main application search box. I taught myself TypeScript, unit testing using Jest and Enzyme, and how to deploy my changes to the staging and production environments.• Developed a browser extension that allows Schoology’s employees to login as external clients to be able to provide a better client support service and improve client satisfaction. I learned how to use the Chrome Extension API, Schoology API, and leveraged my frontend development skills, utilizing HTML, CSS, and JavaScript. • Implemented an autocomplete feature to improve the UI/UX of the main application search box. I taught myself TypeScript, unit testing using Jest and Enzyme, and how to deploy my changes to the staging and production environments.
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    )
-}
-
-function Test3(props) {
-    return (
-        <div className="experience d-flex">
-            <div className="logo-container">
-                <a target="_blank" href="http://www.bcc.cuny.edu/">
-                    <i className="fa-solid fa-building"></i>
-                </a>
-            </div>
-            <div className="experience-content">
-                <h3 className="company mb-3">
-                    <a target="_blank" href="http://www.bcc.cuny.edu/">CUNY Bronx Community
-                        College</a>
-                </h3>
-                <div className="mb-3">
-                    <h4 className="position mb-2">Computer Science Tutor</h4>
-                    <p className="date-location mb-1">
-                        <span className="location">Bronx, NY</span>Aug 2018 - Jun 2019
-                    </p>
-                    <ul className="description-list">
-                        <li>
-                            Helped computer science students with programming I, II, data structures and algorithms using Python.
-                        </li>
-                        <li>
-                            Helped them understand fundamental programming concepts, like variables, loops, functions, classes, and more advanced data structures and algorithms concepts.
-                        </li>
-                        <li>
-                            Assisted them in the debugging and implementation of Python’s programs.
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    )
-}
-
-function Test4() {
-    return (
-        <div className="experience d-flex">
-            <div className="logo-container">
-                <a target="_blank" href="https://www.qsac.com/">
-                    <i className="fa-solid fa-building"></i>
-                </a>
-            </div>
-            <div className="experience-content">
-                <h3 className="company mb-3">
-                    <a target="_blank" href="https://www.qsac.com/">QSAC (Quality Services
-                        for the
-                        Autism Community)</a>
-                </h3>
-                <div>
-                    <h4 className="position mb-2">Therapy Assistant</h4>
-                    <p className="date-location mb-1">
-                        <span className="location">Bronx, NY</span>Nov 2017 - Feb 2018
-                    </p>
-                    <ul className="description-list">
-                        <li>
-                            Assisted a youth group of 5 children in their reading
-                            comprehension.
-                        </li>
-                        <li>
-                            Taught life skills such as personal hygiene,
-                            socialization skills, recreation, and some academics.
-                        </li>
-
-                        <li>
-                            Maintained an organized and well-established working
-                            environment.
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    )
-}
-
-const data = [
-    {
-        heading: 'RubyLaw',
-        content: <Test />,
-    },
-    {
-        heading: 'Schoology',
-        content: <Test2 />,
-    },
-    {
-        heading: 'CUNY Bronx Community College',
-        content: <Test3 />,
-    },
+export const roles = [
+  {
+    id: 'amex',
+    org: 'American Express',
+    context: 'Digital Wallet and Card Management',
+    positions: [
+      {
+        title: 'Senior Software Engineer',
+        dates: 'Dec 2024 – Oct 2026',
+        location: 'Sunrise, FL',
+        highlights: [
+          'Developed 15+ features for the Digital Wallet service, supporting 100K+ monthly active users and processing ~10M monthly transactions in the US, using React, TypeScript, and RPC-based APIs.',
+          'Increased profile completion rates by 18% by rebuilding the Profile page using React and TypeScript, redesigning component architecture, and improving state management and data modeling.',
+          'Improved Customer Profile service availability from 99.00% to 99.94% by migrating phone and email modules from GraphQL to RPC-based APIs.',
+          'Enabled the launch of Profile, Freeze Card, and Card Replacement services across 9 international markets by implementing internationalization (i18n) using React-Intl.',
+          'Improved average page load speed by 30% across the Profile, Digital Wallet, Freeze Card, and Card Replacement pages by enforcing a 200KB React bundle budget and implementing lazy loading, code splitting, and image optimization.',
+          'Automated the development workflow from Jira tickets to pull requests by building custom Claude Code skills for planning and implementation, integrating Jira via MCP and GitHub via CLI.',
+        ],
+      },
+    ],
+  },
+  {
+    id: 'rubylaw',
+    org: 'RubyLaw',
+    context: 'CMS and web platform for law firms',
+    positions: [
+      {
+        title: 'Senior Software Engineer',
+        dates: 'Sep 2019 – Nov 2024',
+        location: 'Remote',
+        highlights: [
+          'Led the end-to-end implementation of 5 new client projects, making architectural decisions and coordinating with stakeholders, and contributed to 20+ live web applications using React, Express.js, and PostgreSQL.',
+          'Reduced page load time by 10+ seconds by identifying a performance bottleneck and consolidating 22 API calls into 2 through query optimization.',
+          'Automated Workday data imports into the RubyLaw CMS by building a scheduled Node.js integration that pulled data from the Workday SOAP API, mapped it to the CMS data model, and loaded it through the RubyLaw REST API.',
+          'Completed content migrations for 4 new clients by writing Node.js scripts to export, transform, and import data from external SQL databases into the RubyLaw CMS.',
+          'Resolved GitLab CI/CD deployment issues and supported media and URL processing workflows built on AWS S3, microservices, and RabbitMQ, using Kibana and Grafana for observability.',
+        ],
+      },
+    ],
+  },
+  {
+    id: 'schoology',
+    org: 'Schoology',
+    context: 'Learning management platform',
+    positions: [
+      {
+        title: 'Software Engineer',
+        dates: 'Jun 2019 – Aug 2019',
+        location: 'New York, NY',
+        highlights: [
+          'Built an autocomplete feature for the main application search using React and TypeScript, with 100% test coverage achieved through Jest and Enzyme.',
+          'Developed a Chrome extension that enabled support staff to log in as clients and troubleshoot issues directly, integrating the Chrome Extension and Schoology APIs.',
+        ],
+      },
+    ],
+  },
 ];
 
-export default data;
+export const education = [
+  { school: 'Florida International University', credential: 'MS, Computer Science', dates: '2024 – 2026' },
+  { school: 'Lehman College, CUNY', credential: 'BS, Computer Science', dates: '2019 – 2020' },
+  { school: 'Bronx Community College, CUNY', credential: 'AS, Computer Science', dates: '2017 – 2018' },
+];
+
+export const honors = [
+  'Phi Theta Kappa Honor Society member',
+  'Guttman Transfer Scholarship recipient',
+  'Bronx Community College Foundation Scholarship recipient',
+  'CUNY Athletic Conference Scholar-Athlete Award (×2)',
+];
