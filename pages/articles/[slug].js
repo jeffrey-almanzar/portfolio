@@ -1,68 +1,26 @@
-import fs from "fs";
-import matter from "gray-matter";
+import fs from 'fs';
+import matter from 'gray-matter';
 import md from 'markdown-it';
+import Page from '../../components/Page';
 
-import Link from "next/link";
-
-import {
-  Heading,
-  Divider,
-} from '@chakra-ui/react';
-
-// The page for each post
 export default function Post({ frontmatter, content }) {
-
-  const { title, author, category, date, bannerImage, tags } = frontmatter
+  const { title, category, date } = frontmatter;
 
   return (
-    <main>
-      <div className="container py-5">
-        <div className="pb-2">
-          <Link href='/articles'>
-            <span>Articles</span>
-          </Link>
-        </div>
-
-        <div className="article-header mb-4">
-          <Heading as="h1" size="lg">{title}</Heading>
-          <div className="d-flex pt-2">
-            <p className="pe-3">{date}</p>
-            <p>{category}</p>
-          </div>
-        </div>
-        <Divider style={{backgroundColor: 'transparent'}} />
-        <div className="pt-5" dangerouslySetInnerHTML={{ __html: md().render(content) }} />
-      </div>
-    </main>
+    <Page title={title} intro={[date, category].filter(Boolean).join(' · ')}>
+      <div className="prose article__body" dangerouslySetInnerHTML={{ __html: md().render(content) }} />
+    </Page>
   );
 }
 
-// Generating the paths for each post
 export async function getStaticPaths() {
-  // Get list of all files from our posts directory
-  const files = fs.readdirSync("articles");
-  // Generate a path for each one
-  const paths = files.map((fileName) => ({
-    params: {
-      slug: fileName.replace(".md", ""),
-    },
-  }));
-  // return list of paths
-  return {
-    paths,
-    fallback: false,
-  };
+  const files = fs.readdirSync('articles');
+  const paths = files.map((fileName) => ({ params: { slug: fileName.replace('.md', '') } }));
+  return { paths, fallback: false };
 }
 
-
-// Generate the static props for the page
 export async function getStaticProps({ params: { slug } }) {
-    const fileName = fs.readFileSync(`articles/${slug}.md`, 'utf-8');
-    const { data: frontmatter, content } = matter(fileName);
-    return {
-      props: {
-        frontmatter,
-        content,
-      },
-    };
+  const file = fs.readFileSync(`articles/${slug}.md`, 'utf-8');
+  const { data: frontmatter, content } = matter(file);
+  return { props: { frontmatter, content } };
 }
