@@ -2,16 +2,16 @@ import site from '../data/site';
 
 const engagements = [
   {
-    title: 'Full-time roles.',
-    body: 'Senior engineering roles in backend, platform and AI engineering, on teams that care how software is built.',
+    title: 'Full-time engineering.',
+    body: 'Senior software engineering roles focused on software architecture, backend development, distributed systems, and AI engineering.',
   },
   {
     title: 'Fractional engineering.',
-    body: 'Senior engineering capacity for teams that need architecture and delivery without a full-time hire.',
+    body: 'Hands-on senior engineering expertise for teams that need additional technical capacity, architectural guidance, or ownership of specific engineering initiatives.',
   },
   {
     title: 'Consulting & advisory.',
-    body: 'Architecture reviews, AI system design and technical guidance for founders and engineering leaders.',
+    body: 'Software architecture reviews, AI integration, technical problem-solving, and engineering guidance.',
   },
 ];
 
@@ -31,7 +31,9 @@ export function ContactActions() {
   return (
     <section className="subsection" aria-labelledby="contact-title">
       <h2 id="contact-title" className="subsection__title">Get in touch</h2>
-      <p className="subsection__intro">Tell me what you’re building and where you need help.</p>
+      <p className="subsection__intro">
+        I’d love to learn more about what you’re building and the technical challenges you’re looking to solve.
+      </p>
       <div className="contact__actions">
         <a className="button" href={`mailto:${site.email}`}>
           Email me

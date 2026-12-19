@@ -1,4 +1,5 @@
 import SiteNav from './SiteNav';
+import site from '../data/site';
 
 export default function Hero() {
   return (
@@ -15,10 +16,11 @@ export default function Hero() {
         <h1 className="hero__intro">
           <span className="hero__hello">Hi, I’m Jeffrey Almanzar.</span>{' '}
           <span className="hero__bio">
-            I’m a senior software engineer focused on architecture, backend and AI, formerly at American Express. I
-            help teams build better software, not just more software. I live in Miami, FL.
+            I’m a senior software engineer based in Miami, FL, focused on software architecture, backend, and AI
+            engineering, with 7+ years of experience and an MS in Computer Science.
           </span>
         </h1>
+        <p className="hero__intro hero__more">{site.uvp}</p>
         <SiteNav variant="home" />
       </div>
     </header>

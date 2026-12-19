@@ -299,6 +299,11 @@ a:hover .arrow {
   font: inherit;
 }
 
+/* Second paragraph of the intro: same voice, a short gap. */
+.hero .hero__more {
+  margin-top: 16px;
+}
+
 .hero .site-nav {
   margin-top: 40px;
 }
@@ -762,7 +767,8 @@ a:hover .arrow {
     line-height: 1.2;
   }
 
-  .hero__bio {
+  .hero__bio,
+  .hero .hero__more {
     display: block;
     margin-top: 14px;
     font-size: 1.1875rem;

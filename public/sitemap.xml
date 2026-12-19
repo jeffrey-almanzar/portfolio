@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://jeffreyalmanzar.com/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://jeffreyalmanzar.com/about</loc>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://jeffreyalmanzar.com/experience</loc>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://jeffreyalmanzar.com/projects</loc>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://jeffreyalmanzar.com/work-with-me</loc>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.8</priority>
+  </url>
+</urlset>

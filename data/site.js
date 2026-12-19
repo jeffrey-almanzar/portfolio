@@ -5,8 +5,10 @@ const site = {
   location: 'Miami, FL',
   url: 'https://jeffreyalmanzar.com',
   email: 'jeffreyalmanzardev@gmail.com',
-  description:
-    'Senior Software Engineer in software architecture, backend and AI engineering. I help engineering teams solve complex technical problems and build scalable software and AI systems, without compromising quality.',
+  // Unique value proposition: reused on Home, About and Work with me, and in metadata.
+  uvp: 'I help engineering teams build and scale reliable software, integrate AI into their products and workflows, and ship features faster without compromising quality.',
+  brandMessage: 'Building Scalable & Intelligent Systems',
+  ogImage: '/og-image.png',
   socials: [
     { id: 'linkedin', label: 'LinkedIn', handle: 'in/jeffrey-almanzar', href: 'https://www.linkedin.com/in/jeffrey-almanzar/' },
     { id: 'github', label: 'GitHub', handle: 'jeffrey-almanzar', href: 'https://github.com/jeffrey-almanzar' },

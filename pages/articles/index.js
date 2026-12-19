@@ -5,7 +5,7 @@ import Page from '../../components/Page';
 
 export default function Articles({ posts }) {
   return (
-    <Page title="Articles">
+    <Page title="Articles" seo={{ title: 'Articles | Jeffrey Almanzar', description: 'Articles.', path: '/articles', noindex: true }}>
       <ul className="article-list">
         {posts.map(({ slug, frontmatter }) => (
           <li key={slug}>

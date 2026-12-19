@@ -5,7 +5,7 @@ export const roles = [
     context: 'Digital Wallet and Card Management',
     positions: [
       {
-        title: 'Senior Software Engineer',
+        title: 'Software Engineer III',
         dates: 'Dec 2024 – Oct 2026',
         location: 'Sunrise, FL',
         highlights: [
@@ -26,7 +26,7 @@ export const roles = [
     positions: [
       {
         title: 'Senior Software Engineer',
-        dates: 'Sep 2019 – Nov 2024',
+        dates: 'Jun 2020 – Nov 2024',
         location: 'Remote',
         highlights: [
           'Led the end-to-end implementation of 5 new client projects, making architectural decisions and coordinating with stakeholders, and contributed to 20+ live web applications using React, Express.js, and PostgreSQL.',
@@ -34,6 +34,17 @@ export const roles = [
           'Automated Workday data imports into the RubyLaw CMS by building a scheduled Node.js integration that pulled data from the Workday SOAP API, mapped it to the CMS data model, and loaded it through the RubyLaw REST API.',
           'Completed content migrations for 4 new clients by writing Node.js scripts to export, transform, and import data from external SQL databases into the RubyLaw CMS.',
           'Resolved GitLab CI/CD deployment issues and supported media and URL processing workflows built on AWS S3, microservices, and RabbitMQ, using Kibana and Grafana for observability.',
+        ],
+      },
+      {
+        title: 'Software Engineer',
+        dates: 'Sep 2019 – May 2020',
+        location: 'New York, NY',
+        highlights: [
+          'Improved server-side PDF rendering across multiple projects by migrating from wkhtmltopdf to Puppeteer, resolving CSS and styling inconsistencies and improving browser compatibility.',
+          'Implemented WCAG 2.1 Level AA compliance on a client website by resolving 40+ accessibility issues using semantic HTML, ARIA attributes, and keyboard navigation.',
+          'Implemented and automated 100+ test cases using the Cypress.io testing framework, improving test reliability and reducing testing times in collaboration with the QA team and UI/UX designers.',
+          'Reduced test execution time by 10+ minutes by caching access tokens, eliminating redundant login API calls and requiring only one authentication request per test suite.',
         ],
       },
     ],
@@ -50,6 +61,23 @@ export const roles = [
         highlights: [
           'Built an autocomplete feature for the main application search using React and TypeScript, with 100% test coverage achieved through Jest and Enzyme.',
           'Developed a Chrome extension that enabled support staff to log in as clients and troubleshoot issues directly, integrating the Chrome Extension and Schoology APIs.',
+        ],
+      },
+    ],
+  },
+  {
+    id: 'bcc',
+    org: 'CUNY Bronx Community College',
+    context: 'Computer science department',
+    positions: [
+      {
+        title: 'Computer Science Tutor',
+        dates: 'Aug 2018 – Jun 2019',
+        location: 'Bronx, NY',
+        highlights: [
+          'Tutored computer science students in Programming I and II, data structures, and algorithms using Python.',
+          'Helped students understand fundamental programming concepts, such as variables, loops, functions, and classes, as well as more advanced data structures and algorithms concepts.',
+          'Assisted students with debugging and implementing their Python programs.',
         ],
       },
     ],

@@ -3,8 +3,8 @@ import { roles } from '../data/experience';
 function RoleCard({ role }) {
   return (
     <>
-      {role.positions.map((p) => (
-        <article key={p.title + p.dates} className="card role-card" id={`role-${role.id}`}>
+      {role.positions.map((p, i) => (
+        <article key={p.title + p.dates} className="card role-card" id={i === 0 ? `role-${role.id}` : undefined}>
           <p className="label">
             {p.dates} · {p.location}
           </p>
