@@ -2,7 +2,8 @@ import { useEffect, useRef, useState } from 'react';
 import dynamic from 'next/dynamic';
 import SiteNav from './SiteNav';
 
-// Video.js loads only when the visitor opens the video, keeping the homepage light.
+// The player's code loads in the background once the homepage is idle, so the
+// first paint stays light. The video file itself is only fetched on play.
 const IntroVideo = dynamic(() => import('./IntroVideo'), { ssr: false });
 
 function PlayIcon() {
@@ -23,19 +24,41 @@ function CloseIcon() {
 
 export default function Hero() {
   const dialogRef = useRef(null);
-  const [videoOpen, setVideoOpen] = useState(false);
+  const videoRef = useRef(null);
+  const [playerMounted, setPlayerMounted] = useState(false);
+  const [autoPlay, setAutoPlay] = useState(false);
 
-  // Unmount the player whenever the dialog closes (Escape, ✕ or backdrop), which stops playback.
+  // Mount the player inside the closed dialog once the page is idle.
+  useEffect(() => {
+    const mount = () => setPlayerMounted(true);
+    if ('requestIdleCallback' in window) {
+      const id = window.requestIdleCallback(mount, { timeout: 2000 });
+      return () => window.cancelIdleCallback(id);
+    }
+    const id = window.setTimeout(mount, 1000);
+    return () => window.clearTimeout(id);
+  }, []);
+
+  // Pause whenever the dialog closes (Escape, ✕ or backdrop).
   useEffect(() => {
     const dialog = dialogRef.current;
-    const onClose = () => setVideoOpen(false);
+    const onClose = () => videoRef.current?.pause();
     dialog.addEventListener('close', onClose);
     return () => dialog.removeEventListener('close', onClose);
   }, []);
 
   const openVideo = () => {
-    setVideoOpen(true);
     dialogRef.current.showModal();
+    const video = videoRef.current;
+    if (video) {
+      // Called inside the tap/click handler, so mobile browsers (iOS included) allow
+      // playback with sound.
+      video.play().catch(() => {});
+    } else {
+      // Tapped before the player finished loading: mount it now and let it autoplay.
+      setAutoPlay(true);
+      setPlayerMounted(true);
+    }
   };
   const closeVideo = () => dialogRef.current.close();
 
@@ -75,7 +98,7 @@ export default function Hero() {
           <button type="button" className="video-dialog__close" onClick={closeVideo} aria-label="Close video">
             <CloseIcon />
           </button>
-          {videoOpen && <IntroVideo autoplay />}
+          {playerMounted && <IntroVideo mediaRef={videoRef} autoPlay={autoPlay} />}
         </div>
       </dialog>
     </header>

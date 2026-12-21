@@ -10,7 +10,6 @@
   },
   "dependencies": {
     "@videojs/react": "^10.10.0",
-    "@videojs/youtube-video": "^10.10.0",
     "framer-motion": "^10.18.0",
     "gray-matter": "^4.0.3",
     "markdown-it": "^15.1.0",
